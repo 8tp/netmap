@@ -19,35 +19,9 @@ netmap discovers devices on your local network via ARP scanning, probes for open
 
 ## Preview
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  Interface: en0    │  Subnet: 192.168.1.0/24  │  Hosts: 12/254         │
-│  Local IP: .42     │  Gateway: 192.168.1.1    │  Scan complete         │
-├──────────────────────────────────────────────────────────────────────────┤
-│                                                                          │
-│  Network Topology                    Host Detail                         │
-│  ╭──────────╮                         > 192.168.1.1                      │
-│  │  .1 *    │                           Router                           │
-│  │  Router  │                           MAC: A0:36:BC:12:34              │
-│  ╰────┬─────╯                           Vendor: ASUSTek                  │
-│   ┌───┴────┬────────┐                   Latency: 1.2ms                   │
-│ ╭─┴──╮ ╭──┴──╮ ╭───┴─╮                 Status: ● Online                 │
-│ │.42 │ │.100 │ │.103 │                                                   │
-│ │ @  │ │     │ │ NAS │                  Open Ports:                      │
-│ ╰────╯ ╰─────╯ ╰─────╯                 22   SSH                         │
-│                                          80   HTTP                       │
-│  * Gateway  @ You  o Host               443  HTTPS                      │
-│                                                                          │
-├──────────────────────────────────────────────────────────────────────────┤
-│  All Hosts                                                               │
-│  IP              MAC                Vendor       Latency  Ports          │
-│  192.168.1.1     A0:36:BC:12:34     ASUSTek      1.2ms   3 open         │
-│  192.168.1.42  @ D4:61:9D:xx:xx     Apple        —       —              │
-│  192.168.1.100   F8:FF:C2:xx:xx     Apple        3.1ms   1 open         │
-│  192.168.1.103   00:11:32:xx:xx     Synology     2.8ms   4 open         │
-╰──────────────────────────────────────────────────────────────────────────╯
-  ↑↓ Select  Enter Detail  t Topology  r Rescan  s Sort  e Export  q Quit
-```
+<p align="center">
+  <img src="assets/preview.svg" alt="netmap preview" width="760"/>
+</p>
 
 ## Features
 
