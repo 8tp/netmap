@@ -1,0 +1,23 @@
+# Binary
+netmap
+netmap.exe
+
+# Export files
+netmap_*.json
+
+# Go
+*.test
+*.out
+*.prof
+coverage.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

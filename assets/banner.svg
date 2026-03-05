@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d68f"/>
+      <stop offset="50%" style="stop-color:#00c8ff"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="200" rx="12" fill="url(#bg)"/>
+  <!-- Grid lines -->
+  <g stroke="#1e2937" stroke-width="0.5" opacity="0.5">
+    <line x1="0" y1="50" x2="800" y2="50"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="200" y1="0" x2="200" y2="200"/>
+    <line x1="400" y1="0" x2="400" y2="200"/>
+    <line x1="600" y1="0" x2="600" y2="200"/>
+  </g>
+  <!-- Network nodes -->
+  <g filter="url(#blur)" opacity="0.4">
+    <circle cx="400" cy="55" r="18" fill="#00d68f"/>
+    <circle cx="250" cy="120" r="12" fill="#00c8ff"/>
+    <circle cx="350" cy="140" r="10" fill="#00c8ff"/>
+    <circle cx="480" cy="130" r="11" fill="#00c8ff"/>
+    <circle cx="550" cy="115" r="13" fill="#a855f7"/>
+    <circle cx="300" cy="90" r="9" fill="#00c8ff"/>
+    <circle cx="520" cy="80" r="10" fill="#a855f7"/>
+  </g>
+  <!-- Connection lines -->
+  <g stroke="url(#glow)" stroke-width="1.5" opacity="0.6">
+    <line x1="400" y1="55" x2="250" y2="120"/>
+    <line x1="400" y1="55" x2="350" y2="140"/>
+    <line x1="400" y1="55" x2="480" y2="130"/>
+    <line x1="400" y1="55" x2="550" y2="115"/>
+    <line x1="400" y1="55" x2="300" y2="90"/>
+    <line x1="400" y1="55" x2="520" y2="80"/>
+    <line x1="550" y1="115" x2="520" y2="80"/>
+  </g>
+  <!-- Solid nodes -->
+  <circle cx="400" cy="55" r="8" fill="#00d68f"/>
+  <circle cx="250" cy="120" r="5" fill="#00c8ff"/>
+  <circle cx="350" cy="140" r="4.5" fill="#00c8ff"/>
+  <circle cx="480" cy="130" r="5" fill="#00c8ff"/>
+  <circle cx="550" cy="115" r="5.5" fill="#a855f7"/>
+  <circle cx="300" cy="90" r="4" fill="#00c8ff"/>
+  <circle cx="520" cy="80" r="4.5" fill="#a855f7"/>
+  <!-- Node labels -->
+  <text x="400" y="40" text-anchor="middle" fill="#00d68f" font-family="monospace" font-size="9" opacity="0.8">gateway</text>
+  <text x="250" y="138" text-anchor="middle" fill="#6b7b8d" font-family="monospace" font-size="8">.42</text>
+  <text x="480" y="148" text-anchor="middle" fill="#6b7b8d" font-family="monospace" font-size="8">.100</text>
+  <text x="550" y="133" text-anchor="middle" fill="#6b7b8d" font-family="monospace" font-size="8">.103</text>
+  <!-- Title -->
+  <text x="400" y="185" text-anchor="middle" fill="url(#glow)" font-family="monospace" font-size="36" font-weight="bold" letter-spacing="6">netmap</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="400" rx="12" fill="url(#bg2)"/>
+
+  <!-- Phase boxes -->
+  <!-- Phase 1: Discovery -->
+  <rect x="40" y="30" width="150" height="70" rx="8" fill="#0d2818" stroke="#00d68f" stroke-width="1.5"/>
+  <text x="115" y="55" text-anchor="middle" fill="#00d68f" font-family="monospace" font-size="11" font-weight="bold">Phase 1</text>
+  <text x="115" y="75" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">ARP Discovery</text>
+
+  <!-- Phase 2: Identify -->
+  <rect x="220" y="30" width="150" height="70" rx="8" fill="#0d1f2d" stroke="#00c8ff" stroke-width="1.5"/>
+  <text x="295" y="55" text-anchor="middle" fill="#00c8ff" font-family="monospace" font-size="11" font-weight="bold">Phase 2</text>
+  <text x="295" y="75" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">Identification</text>
+
+  <!-- Phase 3: Ports -->
+  <rect x="400" y="30" width="150" height="70" rx="8" fill="#1a1028" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="475" y="55" text-anchor="middle" fill="#a855f7" font-family="monospace" font-size="11" font-weight="bold">Phase 3</text>
+  <text x="475" y="75" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">Port Scanning</text>
+
+  <!-- Phase 4: Latency -->
+  <rect x="580" y="30" width="110" height="70" rx="8" fill="#2d1f0d" stroke="#f0b429" stroke-width="1.5"/>
+  <text x="635" y="55" text-anchor="middle" fill="#f0b429" font-family="monospace" font-size="11" font-weight="bold">Phase 4</text>
+  <text x="635" y="75" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">Latency</text>
+
+  <!-- Arrows between phases -->
+  <g stroke="#3d4450" stroke-width="1.5" marker-end="url(#arrow)">
+    <line x1="190" y1="65" x2="218" y2="65"/>
+    <line x1="370" y1="65" x2="398" y2="65"/>
+    <line x1="550" y1="65" x2="578" y2="65"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d4450"/>
+    </marker>
+  </defs>
+
+  <!-- Scanner layer -->
+  <rect x="40" y="130" width="650" height="55" rx="8" fill="none" stroke="#1e2937" stroke-width="1" stroke-dasharray="4"/>
+  <text x="60" y="152" fill="#3d4450" font-family="monospace" font-size="10">scanner/</text>
+  <text x="60" y="170" fill="#6b7b8d" font-family="monospace" font-size="9">arp.go  fallback.go  ports.go  ping.go  discovery.go</text>
+
+  <!-- Network layer -->
+  <rect x="40" y="200" width="650" height="55" rx="8" fill="none" stroke="#1e2937" stroke-width="1" stroke-dasharray="4"/>
+  <text x="60" y="222" fill="#3d4450" font-family="monospace" font-size="10">network/</text>
+  <text x="60" y="240" fill="#6b7b8d" font-family="monospace" font-size="9">interface.go  dns.go  oui.go</text>
+
+  <!-- UI layer -->
+  <rect x="40" y="270" width="650" height="55" rx="8" fill="none" stroke="#1e2937" stroke-width="1" stroke-dasharray="4"/>
+  <text x="60" y="292" fill="#3d4450" font-family="monospace" font-size="10">ui/</text>
+  <text x="60" y="310" fill="#6b7b8d" font-family="monospace" font-size="9">topology.go  detail.go  table.go  header.go  styles.go</text>
+
+  <!-- App layer -->
+  <rect x="40" y="340" width="650" height="45" rx="8" fill="#0d1820" stroke="#00c8ff" stroke-width="1" stroke-dasharray="4"/>
+  <text x="60" y="362" fill="#3d4450" font-family="monospace" font-size="10">app/</text>
+  <text x="130" y="362" fill="#6b7b8d" font-family="monospace" font-size="9">Bubble Tea model  &middot;  Update/View loop  &middot;  Key bindings</text>
+</svg>
